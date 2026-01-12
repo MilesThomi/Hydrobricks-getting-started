@@ -1,0 +1,19 @@
+# Catchment: ch_trift_stein_wenden_tempindex_landcov
+# Parameter set from calibration (base names)
+melt_factor = 3.40566
+r_snow = 0.0141425
+melt_t_snow = 0.495269
+r_ice = 0.0183436
+melt_t_ice = 1.07914
+k_snow = 0.0252752
+k_ice = 0.709425
+A = 283.901
+k_slow_1 = 0.38065
+k_slow_2 = 0.377795
+percol = 1.444
+k_quick = 0.497857
+
+
+# Performance Metrics (Calibration only)
+KGE_calibration = 0.762
+NSE_calibration = 0.620

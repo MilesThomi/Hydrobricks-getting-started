@@ -1,0 +1,34 @@
+name: hydrobricks_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - xarray
+  - cftime
+  - netcdf4
+  - rasterio
+  - rioxarray
+  - geopandas
+  - shapely
+  - pyproj
+  - pysheds
+  - xarray-spatial
+  - pyarrow
+  - pyet
+  - spotpy
+  - openpyxl
+  - tqdm
+  - pytest
+  - spyder
+  - spyder-kernels
+  - pyyaml
+  - strenum
+  - pip
+  - pip:
+      - hydrobricks==0.7.6
+
